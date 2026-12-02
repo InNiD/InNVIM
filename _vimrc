@@ -99,7 +99,7 @@ set complete=.,w,b,o
 " set completeopt=menuone,preview,noinsert
 " set completeopt=menuone,preview,noselect
 set completeopt=menuone,preview
-set foldmethod=syntax
+set foldmethod=indent
 autocmd FileType * setlocal formatoptions-=r formatoptions-=o
 " set matchpairs+=<:>
 set nobackup
@@ -349,6 +349,7 @@ augroup END
 inoremap ( ()<left>
 inoremap [ []<left>
 inoremap { {}<left>
+inoremap " ""<left>
 " inoremap < <><left>
 " cnoremap ( ()<left>
 " cnoremap [ []<left>
