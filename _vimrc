@@ -318,7 +318,8 @@ augroup FiletypeSettings
     autocmd FileType text onoremap <buffer> J 4gj
     autocmd FileType text onoremap <buffer> K 4gk
     autocmd FileType text onoremap <buffer> L g$
-    autocmd FileType markdown setlocal spell wrap linebreak
+    " autocmd FileType markdown setlocal spell wrap linebreak
+    autocmd FileType markdown setlocal wrap linebreak
     autocmd FileType markdown nnoremap <buffer> j gj
     autocmd FileType markdown nnoremap <buffer> k gk
     autocmd FileType markdown nnoremap <buffer> 0 g0
