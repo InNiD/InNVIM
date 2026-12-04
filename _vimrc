@@ -99,6 +99,7 @@ set complete=.,w,b,o
 " set completeopt=menuone,preview,noinsert
 " set completeopt=menuone,preview,noselect
 set completeopt=menuone,preview
+set foldlevel=99
 set foldmethod=indent
 autocmd FileType * setlocal formatoptions-=r formatoptions-=o
 " set matchpairs+=<:>
@@ -213,6 +214,7 @@ nnoremap J 4j
 nnoremap K 4k
 nnoremap L $
 
+nnoremap <Enter> za
 
 inoremap jk <Esc>
 
