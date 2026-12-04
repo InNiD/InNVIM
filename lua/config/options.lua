@@ -12,7 +12,7 @@ vim.opt.wrap = false
 
 -- Appear
 vim.opt.cmdheight = 1
-vim.opt.cursorline = true
+-- vim.opt.cursorline = true
 -- vim.opt.cursorcolumn = true
 vim.opt.laststatus = 3
 -- vim.opt.number = true
@@ -36,6 +36,8 @@ vim.diagnostic.config({
     virtual_text = true,
     update_in_insert = true,
 })
+vim.opt.foldlevel = 99
+vim.opt.foldmethod = indent
 -- vim.opt.matchpairs:append("<:>")
 vim.opt.swapfile = false
 vim.opt.undofile = true

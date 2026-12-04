@@ -54,6 +54,8 @@ vim.keymap.set("n", "<C-j>", "J", { noremap = true })
 
 vim.keymap.set("n", "<leader>cr", ":<c-u><c-r><c-r>='let @'. v:register .' = '. string(getreg(v:register))<cr><c-f><left>", opts)
 
+vim.keymap.set("n", "<Enter>", "za", { noremap = true })
+
 --------------------------------  Insert Mode --------------------------------
 
 vim.keymap.set("i", "jk", "<Esc>", { noremap = true })

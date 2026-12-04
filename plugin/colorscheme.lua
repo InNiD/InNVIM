@@ -11,12 +11,12 @@
 -- vim.cmd.colorscheme("catppuccin-nvim")
 
 
-vim.pack.add({ { src = "https://github.com/sainnhe/everforest", name = "everforest" } })
--- hard, medium, soft
-vim.g.everforest_background = "medium"
-vim.g.everforest_diagnostic_virtual_text = "colored"
-vim.g.everforest_transparent_background = 2
-vim.cmd.colorscheme("everforest")
+-- vim.pack.add({ { src = "https://github.com/sainnhe/everforest", name = "everforest" } })
+-- -- hard, medium, soft
+-- vim.g.everforest_background = "medium"
+-- vim.g.everforest_diagnostic_virtual_text = "colored"
+-- vim.g.everforest_transparent_background = 2
+-- vim.cmd.colorscheme("everforest")
 
 
 -- vim.pack.add({ { src = "https://github.com/sainnhe/gruvbox-material", name = "gruvbox" } })
@@ -49,11 +49,11 @@ vim.cmd.colorscheme("everforest")
 -- vim.cmd.colorscheme("naysayer")
 
 
--- vim.pack.add({ { src = "https://github.com/shaunsingh/nord.nvim", name = "nord" } })
--- vim.g.nord_disable_background = true
--- -- vim.g.nord_cursorline_transparent = true
--- -- vim.g.nord_enable_sidebar_background = true
--- vim.cmd.colorscheme("nord")
+vim.pack.add({ { src = "https://github.com/shaunsingh/nord.nvim", name = "nord" } })
+vim.g.nord_disable_background = true
+-- vim.g.nord_cursorline_transparent = true
+-- vim.g.nord_enable_sidebar_background = true
+vim.cmd.colorscheme("nord")
 
 
 -- vim.pack.add({ { src = "https://github.com/folke/tokyonight.nvim", name = "tokyonight" } })
