@@ -3,11 +3,11 @@
 
 " Language
 " language en
-let $LANG = "en"
+let $LANG = 'en'
 
 " Others
 set nocompatible
-let g:mapleader=" "
+let g:mapleader=' '
 " set autochdir
 set autoread
 set belloff=all
@@ -34,12 +34,12 @@ set termguicolors
 " colorscheme 256_noir
 " colorscheme antiphoton
 " colorscheme catppuccin
-" let g:everforest_background="soft"
+" let g:everforest_background='soft'
 " let g:everforest_transparent_background=1
 " colorscheme everforest
 " colorscheme fogbell
 " colorscheme fogbell_light
-" let g:gruvbox_contrast_dark="soft"
+" let g:gruvbox_contrast_dark='soft'
 " let g:gruvbox_transparent_bg=1
 " colorscheme gruvbox
 " colorscheme iceberg
@@ -114,15 +114,15 @@ set whichwrap+=[,]
 set wildmenu
 set wildoptions=pum
 
-if has("autocmd") && exists("+omnifunc")
+if has('autocmd') && exists('+omnifunc')
 autocmd Filetype *
-        \    if &omnifunc == "" |
+        \    if &omnifunc == '' |
         \        setlocal omnifunc=syntaxcomplete#Complete |
         \    endif
 endif
 
 " Gui
-if has("gui_running")
+if has('gui_running')
     set guioptions-=m
     set guioptions-=T
     set guioptions-=L
@@ -149,8 +149,8 @@ set tabstop=4
 au BufRead,BufNewFile *.sv set filetype=systemverilog
 au BufRead,BufNewFile *.v  set filetype=verilog
 let b:verilog_indent_modules = 1
-" au BufReadPost * if exists("b:current_syntax")
-" au BufReadPost *   if b:current_syntax == "verilog"
+" au BufReadPost * if exists('b:current_syntax')
+" au BufReadPost *   if b:current_syntax == 'verilog'
 " au BufReadPost *     let b:verilog_indent_modules = 1
 " au BufReadPost *   endif
 " au BufReadPost * endif
@@ -167,12 +167,12 @@ nnoremap <silent><Leader>e :Explore<CR>
 "nnoremap <silent><Leader>or :Rexplore<CR>
 
 " Find
-nnoremap <Leader>f :find<space>
-nnoremap <Leader>g :vimgrep<space>
+" nnoremap <Leader>f :find<space>
+" nnoremap <Leader>g :vimgrep<space>
 " nnoremap <Leader>fg :grep<space>
 
 " Lazygit
-"nnoremap <silent><leader>lg :tabe<CR>:call term_start("lazygit", {"curwin": 1, "term_finish": "close"})<CR>
+"nnoremap <silent><leader>lg :tabe<CR>:call term_start('lazygit', {'curwin': 1, 'term_finish': 'close'})<CR>
 
 " Quickfix
 nnoremap <silent><Leader>qf :copen<CR>
@@ -282,7 +282,7 @@ onoremap L $
 
 
 " iabbrev
-iab xdate <C-r>=strftime("%d/%m/%y %H:%M:%S")<CR>
+iab xdate <C-r>=strftime('%d/%m/%y %H:%M:%S')<CR>
 
 
 " Autocmd
@@ -290,8 +290,8 @@ iab xdate <C-r>=strftime("%d/%m/%y %H:%M:%S")<CR>
     " au!
     " autocmd QuickFixCmdPost * copen
     autocmd BufReadPost * if line("'\"") > 1 && line("'\"") <= line("$") | execute "normal! g'\"" | execute "normal! zz" | endif "自动定位上次编辑位置
-    " autocmd BufDelete * if expand('%:p')!=''&& &bt==""|let g:map_recent_close[expand('%:p')] =
-        " \{'lnum':line('.'),'col':col('.'),'text':'close at '.strftime("%H:%M"),'time':localtime()}
+    " autocmd BufDelete * if expand('%:p')!=''&& &bt==''|let g:map_recent_close[expand('%:p')] =
+        " \{'lnum':line('.'),'col':col('.'),'text':'close at '.strftime('%H:%M'),'time':localtime()}
         " \|endif
 " augroup END
 
@@ -361,9 +361,9 @@ inoremap " ""<left>
 
 
 " Auto pop complete menu
-" inoremap <silent><expr>/ complete_info(["selected"])["selected"]!=-1&&getline(line('.'))[col('.')-2]=='/'?
-            " \ "\<bs>/\<c-x>\<c-f>":
-            " \ "/\<c-x>\<c-f>"
+" inoremap <silent><expr>/ complete_info(['selected'])['selected']!=-1&&getline(line('.'))[col('.')-2]=='/'?
+            " \ '\<bs>/\<c-x>\<c-f>':
+            " \ '/\<c-x>\<c-f>'
 " let g:cmpX=-1|let g:cmpY=-1
 " function! s:feed_popup()
     " if getline('.')[col('.')-1]=='/'|return|endif
@@ -373,7 +373,7 @@ inoremap " ""<left>
     " let s:context=strpart(getline('.'), 0, col('.') - 1)
     " let s:match= matchlist(s:context, '\(\k\{' . s:min_complete . ',}\)$')
     " if empty(s:match)|return|endif
-    " silent! call feedkeys("\<c-n>", 'n')
+    " silent! call feedkeys('\<c-n>', 'n')
     " let g:cmpX=x|let g:cmpY=y
     " return
 " endfunction
@@ -443,12 +443,12 @@ augroup END
 
 
 " Statusline
-let g:status_git_branch=""
+let g:status_git_branch=''
 func! GitBranchShow(chan,msg)
-    let g:status_git_branch=" ".a:msg." "
+    let g:status_git_branch=" '.a:msg.' "
 endfunc
-if g:status_git_branch==""
-    call job_start("git rev-parse --abbrev-ref HEAD",{"out_cb":"GitBranchShow"})
+if g:status_git_branch==''
+    call job_start('git rev-parse --abbrev-ref HEAD',{'out_cb':'GitBranchShow'})
 endif
 
 " set statusline=%1*\ %{g:status_git_branch}
@@ -511,22 +511,30 @@ set statusline+=\ %l-%c\
 
 
 call plug#begin()
-Plug 'junegunn/fzf', { 'do': { -> fzf#install() } }
-Plug 'junegunn/fzf.vim'
-Plug 'ap/vim-buftabline'
+" Plug 'junegunn/fzf', { 'do': { -> fzf#install() } }
+" Plug 'junegunn/fzf.vim'
+Plug 'Yggdroot/LeaderF', { 'do': ':LeaderfInstallCExtension' }
+" Plug 'ap/vim-buftabline'
 call plug#end()
 
 
 " fzf
-let g:fzf_vim = {}
-let g:fzf_vim.preview_window = ['hidden,right,50%,<50(up,40%)', 'ctrl-/']
+" let g:fzf_vim = {}
+" let g:fzf_vim.preview_window = ['hidden,right,50%,<50(up,40%)', 'ctrl-/']
+" nnoremap <Leader>f :Files<CR>
+" nnoremap <Leader>g :Rg<CR>
+" nnoremap <Leader>b :Buffers<CR>
 
+" LeaderF
+let g:Lf_StlSeparator = { 'left': "", 'right': "" }
+let g:Lf_CommandMap = {'<C-K>': ['<C-p>'], '<C-J>': ['<C-n>']}
+let g:Lf_IgnoreCurrentBufferName = 1
+let g:Lf_ShortcutF = '<leader>f'
+let g:Lf_WindowPosition = 'popup'
+noremap <leader>b :<C-U><C-R>=printf('Leaderf buffer %s', '')<CR><CR>
+noremap <leader>g :<C-U><C-R>=printf('Leaderf rg %s', '')<CR><CR>
 
 " vim-bufabline
 " let g:buftabline_indicators = 1
 " let g:buftabline_separators = 1
-
-nnoremap <Leader>f :Files<CR>
-nnoremap <Leader>g :Rg<CR>
-nnoremap <Leader>b :Buffers<CR>
 

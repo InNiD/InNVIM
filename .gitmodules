@@ -7,3 +7,6 @@
 [submodule "plugged/vim-buftabline"]
 	path = plugged/vim-buftabline
 	url = https://github.com/ap/vim-buftabline.git
+[submodule "plugged/LeaderF"]
+	path = plugged/LeaderF
+	url = https://github.com/Yggdroot/LeaderF
