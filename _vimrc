@@ -2,8 +2,7 @@
 " source $VIMRUNTIME/vimrc_example.vim
 
 " Language
-" language en
-let $LANG = 'en'
+language en_US.UTF-8
 
 " Others
 set nocompatible
