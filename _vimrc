@@ -189,24 +189,24 @@ nnoremap <silent><nowait><C-w> :bd<CR>
 nnoremap <Leader>b :buffers<CR>:b<space>
 "nnoremap <Leader>bc :buffers<CR>:bd<space>
 
-nnoremap <A-h> <C-w>h
-nnoremap <A-j> <C-w>j
-nnoremap <A-k> <C-w>k
-nnoremap <A-l> <C-w>l
-nnoremap <silent><A--> :split<CR>
-nnoremap <silent><A-\> :vsplit<CR>
-nnoremap <silent><A-w> :close<CR>
-nnoremap <silent><A-o> :only<CR>
-nnoremap <silent><A-Up> :resize +2<CR>
-nnoremap <silent><A-Down> :resize -2<CR>
-nnoremap <silent><A-Left> :vertical resize -2<CR>
-nnoremap <silent><A-Right> :vertical resize +2<CR>
+nnoremap <M-h> <C-w>h
+nnoremap <M-j> <C-w>j
+nnoremap <M-k> <C-w>k
+nnoremap <M-l> <C-w>l
+nnoremap <silent><M--> :split<CR>
+nnoremap <silent><M-\> :vsplit<CR>
+nnoremap <silent><M-w> :close<CR>
+nnoremap <silent><M-o> :only<CR>
+nnoremap <silent><M-Up> :resize +2<CR>
+nnoremap <silent><M-Down> :resize -2<CR>
+nnoremap <silent><M-Left> :vertical resize -2<CR>
+nnoremap <silent><M-Right> :vertical resize +2<CR>
 
 nnoremap x "_x
 nnoremap s "_s
-nnoremap <A-d> "_d
-nnoremap <A-c> "_c
-nnoremap <A-x> i<space><Esc>
+nnoremap <M-d> "_d
+nnoremap <M-c> "_c
+nnoremap <M-x> i<space><Esc>
 nnoremap Y y$
 nnoremap H ^
 nnoremap J 4j
@@ -217,18 +217,18 @@ nnoremap <Enter> za
 
 inoremap jk <Esc>
 
-inoremap <A-h> <C-\><C-n><C-w>hi
-inoremap <A-j> <C-\><C-n><C-w>ji
-inoremap <A-k> <C-\><C-n><C-w>ki
-inoremap <A-l> <C-\><C-n><C-w>li
-inoremap <silent><A--> <C-\><C-n>:split<CR>i
-inoremap <silent><A-\> <C-\><C-n>:vsplit<CR>i
-inoremap <silent><A-w> <C-\><C-n>:close<CR>i
-inoremap <silent><A-o> <C-\><C-n>:only<CR>i
-inoremap <silent><A-Up> <C-\><C-n>:resize +2<CR>i
-inoremap <silent><A-Down> <C-\><C-n>:resize -2<CR>i
-inoremap <silent><A-Left> <C-\><C-n>:vertical resize -2<CR>i
-inoremap <silent><A-Right> <C-\><C-n>:vertical resize +2<CR>i
+inoremap <M-h> <C-\><C-n><C-w>hi
+inoremap <M-j> <C-\><C-n><C-w>ji
+inoremap <M-k> <C-\><C-n><C-w>ki
+inoremap <M-l> <C-\><C-n><C-w>li
+inoremap <silent><M--> <C-\><C-n>:split<CR>i
+inoremap <silent><M-\> <C-\><C-n>:vsplit<CR>i
+inoremap <silent><M-w> <C-\><C-n>:close<CR>i
+inoremap <silent><M-o> <C-\><C-n>:only<CR>i
+inoremap <silent><M-Up> <C-\><C-n>:resize +2<CR>i
+inoremap <silent><M-Down> <C-\><C-n>:resize -2<CR>i
+inoremap <silent><M-Left> <C-\><C-n>:vertical resize -2<CR>i
+inoremap <silent><M-Right> <C-\><C-n>:vertical resize +2<CR>i
 
 inoremap <C-h> <left>
 inoremap <C-j> <down>
@@ -258,18 +258,18 @@ cnoremap <C-e> <end>
 
 tnoremap <silent><C-h> <C-\><C-n>:bp<CR>i
 tnoremap <silent><C-l> <C-\><C-n>:bn<CR>i
-tnoremap <A-h> <C-\><C-n><C-w>hi
-tnoremap <A-j> <C-\><C-n><C-w>ji
-tnoremap <A-k> <C-\><C-n><C-w>ki
-tnoremap <A-l> <C-\><C-n><C-w>li
-tnoremap <silent><A--> <C-\><C-n>:split<CR>i
-tnoremap <silent><A-\> <C-\><C-n>:vsplit<CR>i
-tnoremap <silent><A-w> <C-\><C-n>:close<CR>i
-tnoremap <silent><A-o> <C-\><C-n>:only<CR>i
-tnoremap <silent><A-Up> <C-\><C-n>:resize +2<CR>i
-tnoremap <silent><A-Down> <C-\><C-n>:resize -2<CR>i
-tnoremap <silent><A-Left> <C-\><C-n>:vertical resize -2<CR>i
-tnoremap <silent><A-Right> <C-\><C-n>:vertical resize +2<CR>i
+tnoremap <M-h> <C-\><C-n><C-w>hi
+tnoremap <M-j> <C-\><C-n><C-w>ji
+tnoremap <M-k> <C-\><C-n><C-w>ki
+tnoremap <M-l> <C-\><C-n><C-w>li
+tnoremap <silent><M--> <C-\><C-n>:split<CR>i
+tnoremap <silent><M-\> <C-\><C-n>:vsplit<CR>i
+tnoremap <silent><M-w> <C-\><C-n>:close<CR>i
+tnoremap <silent><M-o> <C-\><C-n>:only<CR>i
+tnoremap <silent><M-Up> <C-\><C-n>:resize +2<CR>i
+tnoremap <silent><M-Down> <C-\><C-n>:resize -2<CR>i
+tnoremap <silent><M-Left> <C-\><C-n>:vertical resize -2<CR>i
+tnoremap <silent><M-Right> <C-\><C-n>:vertical resize +2<CR>i
 
 tnoremap <Esc> <C-\><C-n>
 
