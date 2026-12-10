@@ -530,8 +530,8 @@ let g:Lf_CommandMap = {'<C-K>': ['<C-p>'], '<C-J>': ['<C-n>']}
 let g:Lf_IgnoreCurrentBufferName = 1
 let g:Lf_ShortcutF = '<leader>f'
 let g:Lf_WindowPosition = 'popup'
-noremap <leader>b :<C-U><C-R>=printf('Leaderf buffer %s', '')<CR><CR>
-noremap <leader>g :<C-U><C-R>=printf('Leaderf rg %s', '')<CR><CR>
+noremap <silent><leader>b :<C-U><C-R>=printf('Leaderf buffer %s', '')<CR><CR>
+noremap <silent><leader>g :<C-U><C-R>=printf('Leaderf rg %s', '')<CR><CR>
 
 " vim-bufabline
 " let g:buftabline_indicators = 1
